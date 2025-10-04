@@ -1,0 +1,19 @@
+Voiceover script (approx 5 minutes):
+
+00:00 - 00:20: Introduction
+"Hi, I'm presenting the Autonomous AI Tutor Orchestrator — a middleware that turns natural student chat into structured calls to educational tools..."
+
+00:20 - 01:00: Problem & Solution
+"Students often need multiple micro-tools (notes, quizzes, flashcards). Our Orchestrator automates tool selection and parameter extraction using a hybrid LLM + rule approach..."
+
+01:00 - 02:00: Architecture & Flow
+"The flow starts with FastAPI receiving the message, LangGraph-style workflow selects tool, param extractor produces JSON; schema validator checks it; adapter calls tool and normalizer returns unified response..."
+
+02:00 - 03:30: Live Demo Walkthrough
+"Scenario 1: Practice problems for derivatives. Show the API call and returned quiz. Scenario 2: Notes on the water cycle. Scenario 3: Ambiguous request and clarification question..."
+
+03:30 - 04:30: Error Handling & Personalization
+"We demonstrate retries on tool failures, and personalization by storing session-level preferences to adapt teaching style..."
+
+04:30 - 05:00: Wrap-up
+"This repo contains a runnable skeleton, tests, and Dockerfile. Next steps and metrics are on the final slide. Thank you."
